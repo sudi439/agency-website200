@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlobalPath — Foreign Employment Agency</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-icon">✈</span>
+        <span>GLOBAL<em>PATH</em></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#jobs" class="nav-link" onclick="closeMenu()"><span>01</span> Jobs</a></li>
+        <li><a href="#countries" class="nav-link" onclick="closeMenu()"><span>02</span> Countries</a></li>
+        <li><a href="#services" class="nav-link" onclick="closeMenu()"><span>03</span> Services</a></li>
+        <li><a href="#testimonials" class="nav-link" onclick="closeMenu()"><span>04</span> Stories</a></li>
+        <li><a href="#contact" class="btn-nav" onclick="closeMenu()">Apply Free →</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <!-- Animated BG grid -->
+    <div class="hero-grid"></div>
+    <!-- Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Floating particles -->
+    <div class="particles" id="particles"></div>
+
+    <div class="hero-container">
+      <div class="hero-left">
+        <div class="hero-badge reveal-up">
+          <span class="badge-dot"></span>
+          <span>Licensed & Government Registered Agency</span>
+        </div>
+
+        <h1 class="hero-h1">
+          <span class="line reveal-up" style="--d:0.1s">YOUR</span>
+          <span class="line accent-line reveal-up" style="--d:0.2s">GATEWAY</span>
+          <span class="line reveal-up" style="--d:0.3s">TO MIDDLE</span>
+          <span class="line accent-line reveal-up" style="--d:0.4s">EAST.</span>
+        </h1>
+
+        <p class="hero-sub reveal-up" style="--d:0.5s">
+          We connect skilled professionals with top employers across UAE, Saudi Arabia, Qatar, Kuwait, Oman, and Bahrain. Safe, legal, hassle-free.
+        </p>
+
+        <div class="hero-cta reveal-up" style="--d:0.6s">
+          <a href="#jobs" class="btn btn-gold">Browse Open Jobs <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="btn btn-ghost">Free Consultation</a>
+        </div>
+      </div>
+
+      <div class="hero-right reveal-up" style="--d:0.3s">
+        <!-- Orbital map visualization -->
+        <div class="orbit-viz">
+          <div class="orbit-center">
+            <div class="orbit-hub">
+              <span>YOU</span>
+              <div class="hub-pulse"></div>
+            </div>
+          </div>
+          <div class="orbit orbit-1">
+            <div class="orbit-dest" style="--a:0deg"><div class="dest-chip"><span>🇦🇪</span>UAE</div></div>
+            <div class="orbit-dest" style="--a:72deg"><div class="dest-chip"><span>🇸🇦</span>KSA</div></div>
+            <div class="orbit-dest" style="--a:144deg"><div class="dest-chip"><span>🇶🇦</span>Qatar</div></div>
+            <div class="orbit-dest" style="--a:216deg"><div class="dest-chip"><span>🇰🇼</span>Kuwait</div></div>
+            <div class="orbit-dest" style="--a:288deg"><div class="dest-chip"><span>🇴🇲</span>Oman</div></div>
+          </div>
+          <div class="orbit orbit-2">
+            <div class="orbit-dest" style="--a:36deg"><div class="dest-chip small"><span>🇬🇧</span>UK</div></div>
+            <div class="orbit-dest" style="--a:180deg"><div class="dest-chip small"><span>🇧🇭</span>Bahrain</div></div>
+            <div class="orbit-dest" style="--a:324deg"><div class="dest-chip small"><span>🇲🇾</span>Malaysia</div></div>
+          </div>
+          <svg class="orbit-lines" viewBox="0 0 400 400">
+            <circle cx="200" cy="200" r="110" class="orbit-ring" />
+            <circle cx="200" cy="200" r="160" class="orbit-ring orbit-ring-2" />
+            <circle cx="200" cy="200" r="8" fill="#f59e0b" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats bar -->
+    <div class="hero-stats reveal-up" style="--d:0.7s">
+      <div class="stat-item">
+        <span class="stat-num" data-target="5000">0</span><span class="stat-suf">+</span>
+        <span class="stat-lbl">Workers Placed</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="6">0</span>
+        <span class="stat-lbl">GCC Countries</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="98">0</span><span class="stat-suf">%</span>
+        <span class="stat-lbl">Visa Success Rate</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="200">0</span><span class="stat-suf">+</span>
+        <span class="stat-lbl">Employer Partners</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>✈ ELECTRICIAN — DUBAI</span>
+      <span>★ NURSE — RIYADH</span>
+      <span>✈ CIVIL ENGINEER — KUWAIT</span>
+      <span>★ HOTEL STAFF — DOHA</span>
+      <span>✈ HVAC TECH — MUSCAT</span>
+      <span>★ CAREGIVER — LONDON</span>
+      <span>✈ IT SPECIALIST — ABU DHABI</span>
+      <span>★ DRIVER — BAHRAIN</span>
+      <span>✈ ELECTRICIAN — DUBAI</span>
+      <span>★ NURSE — RIYADH</span>
+      <span>✈ CIVIL ENGINEER — KUWAIT</span>
+      <span>★ HOTEL STAFF — DOHA</span>
+      <span>✈ HVAC TECH — MUSCAT</span>
+      <span>★ CAREGIVER — LONDON</span>
+      <span>✈ IT SPECIALIST — ABU DHABI</span>
+      <span>★ DRIVER — BAHRAIN</span>
+    </div>
+  </div>
+
+  <!-- JOBS SECTION -->
+  <section class="section jobs-section" id="jobs">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">
+          <span class="tag-num">01</span>
+          <span>NOW HIRING</span>
+        </div>
+        <h2 class="section-title reveal-up">Current <em>Job Openings</em></h2>
+        <p class="section-sub reveal-up" style="--d:0.1s">Hand-picked opportunities from verified employers across the Gulf region.</p>
+      </div>
+
+      <div class="jobs-filter reveal-up" style="--d:0.2s">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="construction">Construction</button>
+        <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+        <button class="filter-btn" data-filter="hospitality">Hospitality</button>
+        <button class="filter-btn" data-filter="engineering">Engineering</button>
+      </div>
+
+      <div class="jobs-grid" id="jobsGrid">
+        <div class="job-card reveal-card" data-category="construction">
+          <div class="job-card-top">
+            <div class="job-flag">🇦🇪</div>
+            <span class="job-badge urgent">⚡ Urgent</span>
+          </div>
+          <h3>Electrician</h3>
+          <div class="job-meta">
+            <span><i class="fas fa-building"></i> Al Fara'a Group</span>
+            <span><i class="fas fa-map-marker-alt"></i> Dubai, UAE</span>
+          </div>
+          <div class="job-salary">$1,200 — $1,800<small>/mo</small></div>
+          <p>Skilled electricians for large construction project. Accommodation & transport provided.</p>
+          <a href="#contact" class="job-apply-btn">Apply Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="job-card reveal-card" data-category="healthcare" style="--ci:1">
+          <div class="job-card-top">
+            <div class="job-flag">🇸🇦</div>
+            <span class="job-badge featured">⭐ Featured</span>
+          </div>
+          <h3>Registered Nurse</h3>
+          <div class="job-meta">
+            <span><i class="fas fa-building"></i> King Faisal Hospital</span>
+            <span><i class="fas fa-map-marker-alt"></i> Riyadh, KSA</span>
+          </div>
+          <div class="job-salary">$2,500 — $3,500<small>/mo</small></div>
+          <p>Experienced nurses with valid license. Free housing, medical insurance, annual flight ticket.</p>
+          <a href="#contact" class="job-apply-btn">Apply Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="job-card reveal-card" data-category="hospitality" style="--ci:2">
+          <div class="job-card-top">
+            <div class="job-flag">🇶🇦</div>
+            <span class="job-badge new">✦ New</span>
+          </div>
+          <h3>Hotel Staff</h3>
+          <div class="job-meta">
+            <span><i class="fas fa-building"></i> Marriott International</span>
+            <span><i class="fas fa-map-marker-alt"></i> Doha, Qatar</span>
+          </div>
+          <div class="job-salary">$800 — $1,500<small>/mo</small></div>
+          <p>Housekeeping, front desk, and F&B service staff. Free meals, accommodation, and tips.</p>
+          <a href="#contact" class="job-apply-btn">Apply Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="job-card reveal-card" data-category="engineering" style="--ci:3">
+          <div class="job-card-top">
+            <div class="job-flag">🇰🇼</div>
+            <span class="job-badge urgent">⚡ Urgent</span>
+          </div>
+          <h3>Civil Engineer</h3>
+          <div class="job-meta">
+            <span><i class="fas fa-building"></i> Al-Hani Construction</span>
+            <span><i class="fas fa-map-marker-alt"></i> Kuwait City</span>
+          </div>
+          <div class="job-salary">$3,000 — $4,500<small>/mo</small></div>
+          <p>5+ years experience. Excellent benefits package including family visa sponsorship.</p>
+          <a href="#contact" class="job-apply-btn">Apply Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="job-card reveal-card" data-category="construction" style="--ci:4">
+          <div class="job-card-top">
+            <div class="job-flag">🇴🇲</div>
+            <span class="job-badge new">✦ New</span>
+          </div>
+          <h3>HVAC Technician</h3>
+          <div class="job-meta">
+            <span><i class="fas fa-building"></i> Bahwan Engineering</span>
+            <span><i class="fas fa-map-marker-alt"></i> Muscat, Oman</span>
+          </div>
+          <div class="job-salary">$1,000 — $1,600<small>/mo</small></div>
+          <p>Certified HVAC technicians. Overtime pay, accommodation, and transport included.</p>
+          <a href="#contact" class="job-apply-btn">Apply Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="job-card reveal-card" data-category="healthcare" style="--ci:5">
+          <div class="job-card-top">
+            <div class="job-flag">🇬🇧</div>
+            <span class="job-badge featured">⭐ Featured</span>
+          </div>
+          <h3>Caregiver / Support Worker</h3>
+          <div class="job-meta">
+            <span><i class="fas fa-building"></i> NHS Trust Hospitals</span>
+            <span><i class="fas fa-map-marker-alt"></i> United Kingdom</span>
+          </div>
+          <div class="job-salary">£1,800 — £2,400<small>/mo</small></div>
+          <p>Visa sponsorship, training provided. Pathway to permanent residency available.</p>
+          <a href="#contact" class="job-apply-btn">Apply Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNTRIES SECTION -->
+  <section class="section countries-section" id="countries">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">
+          <span class="tag-num">02</span>
+          <span>DESTINATIONS</span>
+        </div>
+        <h2 class="section-title reveal-up">Where We <em>Place You</em></h2>
+      </div>
+
+      <div class="countries-grid">
+        <div class="country-card reveal-card" style="--ci:0">
+          <div class="country-bg">🇦🇪</div>
+          <div class="country-content">
+            <div class="country-flag-big">🇦🇪</div>
+            <h3>United Arab Emirates</h3>
+            <p>Construction · Hospitality · Healthcare · Retail</p>
+            <span class="country-count">120+ Jobs</span>
+          </div>
+        </div>
+        <div class="country-card reveal-card" style="--ci:1">
+          <div class="country-bg">🇸🇦</div>
+          <div class="country-content">
+            <div class="country-flag-big">🇸🇦</div>
+            <h3>Saudi Arabia</h3>
+            <p>Engineering · Healthcare · IT · Construction</p>
+            <span class="country-count">95+ Jobs</span>
+          </div>
+        </div>
+        <div class="country-card reveal-card" style="--ci:2">
+          <div class="country-bg">🇶🇦</div>
+          <div class="country-content">
+            <div class="country-flag-big">🇶🇦</div>
+            <h3>Qatar</h3>
+            <p>Construction · Hospitality · Security</p>
+            <span class="country-count">60+ Jobs</span>
+          </div>
+        </div>
+        <div class="country-card reveal-card" style="--ci:3">
+          <div class="country-bg">🇰🇼</div>
+          <div class="country-content">
+            <div class="country-flag-big">🇰🇼</div>
+            <h3>Kuwait</h3>
+            <p>Oil & Gas · Engineering · Healthcare</p>
+            <span class="country-count">45+ Jobs</span>
+          </div>
+        </div>
+        <div class="country-card reveal-card" style="--ci:4">
+          <div class="country-bg">🇴🇲</div>
+          <div class="country-content">
+            <div class="country-flag-big">🇴🇲</div>
+            <h3>Oman</h3>
+            <p>Construction · Logistics · Retail</p>
+            <span class="country-count">30+ Jobs</span>
+          </div>
+        </div>
+        <div class="country-card reveal-card" style="--ci:5">
+          <div class="country-bg">🇧🇭</div>
+          <div class="country-content">
+            <div class="country-flag-big">🇧🇭</div>
+            <h3>Bahrain</h3>
+            <p>Banking · Hospitality · IT</p>
+            <span class="country-count">25+ Jobs</span>
+          </div>
+        </div>
+        <div class="country-card reveal-card" style="--ci:6">
+          <div class="country-bg">🇬🇧</div>
+          <div class="country-content">
+            <div class="country-flag-big">🇬🇧</div>
+            <h3>United Kingdom</h3>
+            <p>Healthcare · Agriculture · Care Work</p>
+            <span class="country-count">40+ Jobs</span>
+          </div>
+        </div>
+        <div class="country-card reveal-card" style="--ci:7">
+          <div class="country-bg">🇲🇾</div>
+          <div class="country-content">
+            <div class="country-flag-big">🇲🇾</div>
+            <h3>Malaysia</h3>
+            <p>Manufacturing · Services · Construction</p>
+            <span class="country-count">50+ Jobs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">
+          <span class="tag-num">03</span>
+          <span>WHAT WE DO</span>
+        </div>
+        <h2 class="section-title reveal-up">End-to-End <em>Services</em></h2>
+        <p class="section-sub reveal-up" style="--d:0.1s">From job matching to post-arrival support — we handle everything.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal-card" style="--ci:0">
+          <div class="service-num">01</div>
+          <div class="service-ico"><i class="fas fa-handshake"></i></div>
+          <h3>Job Matching</h3>
+          <p>We match your skills with verified overseas employers offering competitive packages.</p>
+        </div>
+        <div class="service-card reveal-card" style="--ci:1">
+          <div class="service-num">02</div>
+          <div class="service-ico"><i class="fas fa-passport"></i></div>
+          <h3>Visa Processing</h3>
+          <p>Complete visa documentation and processing with a 98% approval rate.</p>
+        </div>
+        <div class="service-card reveal-card" style="--ci:2">
+          <div class="service-num">03</div>
+          <div class="service-ico"><i class="fas fa-file-contract"></i></div>
+          <h3>Document Attestation</h3>
+          <p>Degree certificates, experience letters, and all documents attested officially.</p>
+        </div>
+        <div class="service-card reveal-card" style="--ci:3">
+          <div class="service-num">04</div>
+          <div class="service-ico"><i class="fas fa-plane-departure"></i></div>
+          <h3>Travel & Logistics</h3>
+          <p>Flight booking, airport pickup, and accommodation arranged before you arrive.</p>
+        </div>
+        <div class="service-card reveal-card" style="--ci:4">
+          <div class="service-num">05</div>
+          <div class="service-ico"><i class="fas fa-stethoscope"></i></div>
+          <h3>Medical Checkup</h3>
+          <p>Pre-departure medical screening meeting all destination country requirements.</p>
+        </div>
+        <div class="service-card reveal-card" style="--ci:5">
+          <div class="service-num">06</div>
+          <div class="service-ico"><i class="fas fa-headset"></i></div>
+          <h3>Post-Arrival Support</h3>
+          <p>24/7 assistance after you land — workplace issues to emergency help.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS SECTION -->
+  <section class="section process-section" id="process">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">
+          <span class="tag-num">04</span>
+          <span>HOW IT WORKS</span>
+        </div>
+        <h2 class="section-title reveal-up">5 Steps to Your <em>Dream Job</em></h2>
+      </div>
+
+      <div class="process-timeline">
+        <div class="timeline-line"></div>
+        <div class="process-step reveal-card" style="--ci:0">
+          <div class="pstep-num">01</div>
+          <div class="pstep-icon"><i class="fas fa-clipboard-list"></i></div>
+          <h3>Submit Application</h3>
+          <p>Fill out our form or visit our office with your CV and documents.</p>
+        </div>
+        <div class="process-step reveal-card" style="--ci:1">
+          <div class="pstep-num">02</div>
+          <div class="pstep-icon"><i class="fas fa-search"></i></div>
+          <h3>Job Matching</h3>
+          <p>We find the best opportunities matching your skills and preferences.</p>
+        </div>
+        <div class="process-step reveal-card" style="--ci:2">
+          <div class="pstep-num">03</div>
+          <div class="pstep-icon"><i class="fas fa-video"></i></div>
+          <h3>Interview & Offer</h3>
+          <p>Interview with the employer online and receive your official offer letter.</p>
+        </div>
+        <div class="process-step reveal-card" style="--ci:3">
+          <div class="pstep-num">04</div>
+          <div class="pstep-icon"><i class="fas fa-stamp"></i></div>
+          <h3>Visa & Documentation</h3>
+          <p>We handle all visa paperwork, medical checks, and attestations for you.</p>
+        </div>
+        <div class="process-step reveal-card" style="--ci:4">
+          <div class="pstep-num">05</div>
+          <div class="pstep-icon"><i class="fas fa-plane"></i></div>
+          <h3>Fly & Start Working</h3>
+          <p>Receive your ticket, fly to your destination, and begin your new career!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">
+          <span class="tag-num">05</span>
+          <span>SUCCESS STORIES</span>
+        </div>
+        <h2 class="section-title reveal-up">What Our <em>Workers Say</em></h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="tcard reveal-card" style="--ci:0">
+          <div class="tcard-quote">"</div>
+          <p>"GlobalPath helped me get a job as an electrician in Dubai within 3 weeks. The visa process was smooth and they even picked me up from the airport. Now I'm earning 4x what I made back home."</p>
+          <div class="tcard-author">
+            <div class="tcard-avatar">RK</div>
+            <div>
+              <strong>Rajesh Kumar</strong>
+              <span>Electrician — Dubai, UAE 🇦🇪</span>
+            </div>
+            <div class="tcard-stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="tcard reveal-card" style="--ci:1">
+          <div class="tcard-quote">"</div>
+          <p>"I was nervous about working abroad for the first time, but the team guided me through every step. Now I'm a nurse in Saudi Arabia with a great salary and free accommodation. Thank you!"</p>
+          <div class="tcard-author">
+            <div class="tcard-avatar">MP</div>
+            <div>
+              <strong>Maria Perez</strong>
+              <span>Nurse — Riyadh, KSA 🇸🇦</span>
+            </div>
+            <div class="tcard-stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="tcard reveal-card" style="--ci:2">
+          <div class="tcard-quote">"</div>
+          <p>"Honest agency, no hidden charges. They found me a hotel job in Qatar that matched exactly what I was looking for. The process was fully legal and transparent."</p>
+          <div class="tcard-author">
+            <div class="tcard-avatar">AS</div>
+            <div>
+              <strong>Ahmed Shah</strong>
+              <span>Hotel Staff — Doha, Qatar 🇶🇦</span>
+            </div>
+            <div class="tcard-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left">
+          <div class="section-tag">
+            <span class="tag-num">06</span>
+            <span>APPLY NOW</span>
+          </div>
+          <h2 class="section-title reveal-up">Start Your <em>Journey Today</em></h2>
+          <p class="section-sub reveal-up" style="--d:0.1s">Fill out the form and our team will contact you within 24 hours.</p>
+
+          <div class="contact-cards">
+            <div class="cinfo-card reveal-card" style="--ci:0">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Visit Us</h4>
+                <p>123 Main Street, Business District</p>
+              </div>
+            </div>
+            <div class="cinfo-card reveal-card" style="--ci:1">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Call Us</h4>
+                <p>+1 (555) 123-4567</p>
+              </div>
+            </div>
+            <div class="cinfo-card reveal-card" style="--ci:2">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p>info@globalpath-agency.com</p>
+              </div>
+            </div>
+            <div class="cinfo-card reveal-card" style="--ci:3">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>Hours</h4>
+                <p>Mon–Sat: 9:00 AM – 6:00 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right reveal-card" style="--ci:0">
+          <form class="app-form" id="contactForm">
+            <h3>Quick Application</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="email@example.com" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Phone</label>
+                <input type="tel" placeholder="+1 (555) 000-0000" required />
+              </div>
+              <div class="form-group">
+                <label>Location</label>
+                <input type="text" placeholder="Country / City" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Desired Country</label>
+                <select required>
+                  <option value="">Select country</option>
+                  <option>🇦🇪 UAE</option>
+                  <option>🇸🇦 Saudi Arabia</option>
+                  <option>🇶🇦 Qatar</option>
+                  <option>🇰🇼 Kuwait</option>
+                  <option>🇴🇲 Oman</option>
+                  <option>🇧🇭 Bahrain</option>
+                  <option>🇬🇧 United Kingdom</option>
+                  <option>🇲🇾 Malaysia</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Job Category</label>
+                <select required>
+                  <option value="">Select category</option>
+                  <option>Construction / Skilled Trade</option>
+                  <option>Healthcare / Nursing</option>
+                  <option>Hospitality / Hotel</option>
+                  <option>Engineering</option>
+                  <option>IT / Technology</option>
+                  <option>Driver / Transport</option>
+                  <option>Manufacturing</option>
+                  <option>Security</option>
+                  <option>Caregiving</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Your Experience</label>
+              <textarea placeholder="Briefly describe your qualifications..." rows="4" required></textarea>
+            </div>
+            <label class="form-check">
+              <input type="checkbox" required />
+              <span>I confirm the information is accurate and agree to the terms & privacy policy.</span>
+            </label>
+            <button type="submit" class="btn btn-gold btn-full">
+              Submit Application <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="logo footer-logo">
+          <span class="logo-icon">✈</span>
+          <span>GLOBAL<em>PATH</em></span>
+        </a>
+        <p>Licensed foreign employment agency connecting talent with global opportunities since 2010.</p>
+        <div class="footer-badges">
+          <span><i class="fas fa-certificate"></i> Government Licensed</span>
+          <span><i class="fas fa-shield-alt"></i> ISO 9001 Certified</span>
+        </div>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links-row">
+        <div>
+          <h4>Navigation</h4>
+          <a href="#jobs">Job Openings</a>
+          <a href="#countries">Countries</a>
+          <a href="#services">Services</a>
+          <a href="#testimonials">Success Stories</a>
+          <a href="#contact">Apply Now</a>
+        </div>
+        <div>
+          <h4>Top Destinations</h4>
+          <a href="#">Jobs in UAE</a>
+          <a href="#">Jobs in Saudi Arabia</a>
+          <a href="#">Jobs in Qatar</a>
+          <a href="#">Jobs in Kuwait</a>
+          <a href="#">Jobs in UK</a>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <a href="#">Document Checklist</a>
+          <a href="#">Visa Requirements</a>
+          <a href="#">FAQs</a>
+          <a href="#">Blog</a>
+          <a href="#">Report Fraud</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2024 GlobalPath Foreign Employment Agency. All rights reserved.</p>
+        <div>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/15551234567" class="fab-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span>Chat Now</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
